@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "guanxilicai",
+  "compatibility_date": "2026-06-25",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "guanxi_website"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
