@@ -1,0 +1,114 @@
+{
+  "users": [
+    {
+      "id": "bfe0a48a-13ec-4510-8218-ad3619560e40",
+      "name": "????",
+      "account": "test1782360509556@example.com",
+      "passwordSalt": "b2467351555d9a6966529389b6117b20",
+      "passwordHash": "8ed0916dc27a0e1957ee13d08597ffda5ba767af732e3e7105595ec01155b40082ef50487e01d05420a7549b0f419bcc4e481504eab117b41ede7fb40631fdf0",
+      "createdAt": "2026-06-25T04:08:29.639Z"
+    }
+  ],
+  "sessions": {
+    "0fef8190ffea5332e891c26c99fd9c0b90c887229ee993e4356981547f5cca3f": {
+      "userId": "bfe0a48a-13ec-4510-8218-ad3619560e40",
+      "createdAt": "2026-06-25T04:08:29.643Z",
+      "expiresAt": "2026-07-02T04:08:29.643Z"
+    }
+  },
+  "transactions": {
+    "bfe0a48a-13ec-4510-8218-ad3619560e40": [
+      {
+        "id": "80765abe-fa01-44a6-9bfa-919e03e7dccb",
+        "type": "expense",
+        "category": "??",
+        "icon": "??",
+        "amount": 18.8,
+        "account": "???",
+        "note": "????",
+        "date": "2026-06-25",
+        "createdAt": "2026-06-25T04:08:29.705Z"
+      },
+      {
+        "id": "seed-1",
+        "type": "expense",
+        "category": "餐饮",
+        "icon": "🍜",
+        "amount": 28,
+        "account": "招行储蓄卡",
+        "note": "便利店午餐",
+        "date": "2026-06-25"
+      },
+      {
+        "id": "seed-2",
+        "type": "expense",
+        "category": "交通",
+        "icon": "🚇",
+        "amount": 5,
+        "account": "支付宝",
+        "note": "地铁通勤",
+        "date": "2026-06-25"
+      },
+      {
+        "id": "seed-3",
+        "type": "expense",
+        "category": "购物",
+        "icon": "🛒",
+        "amount": 89.5,
+        "account": "微信支付",
+        "note": "超市日用品",
+        "date": "2026-06-24"
+      },
+      {
+        "id": "seed-4",
+        "type": "expense",
+        "category": "娱乐",
+        "icon": "🎮",
+        "amount": 76,
+        "account": "支付宝",
+        "note": "电影票",
+        "date": "2026-06-23"
+      },
+      {
+        "id": "seed-5",
+        "type": "income",
+        "category": "工资",
+        "icon": "💼",
+        "amount": 12000,
+        "account": "招行储蓄卡",
+        "note": "6月工资",
+        "date": "2026-06-20"
+      },
+      {
+        "id": "seed-6",
+        "type": "expense",
+        "category": "餐饮",
+        "icon": "🍜",
+        "amount": 168,
+        "account": "微信支付",
+        "note": "朋友聚餐",
+        "date": "2026-06-19"
+      },
+      {
+        "id": "seed-7",
+        "type": "expense",
+        "category": "居住",
+        "icon": "🏠",
+        "amount": 2800,
+        "account": "招行储蓄卡",
+        "note": "房租",
+        "date": "2026-06-18"
+      },
+      {
+        "id": "seed-8",
+        "type": "income",
+        "category": "兼职",
+        "icon": "🎯",
+        "amount": 1200,
+        "account": "支付宝",
+        "note": "周末项目",
+        "date": "2026-06-16"
+      }
+    ]
+  }
+}
