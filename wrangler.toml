@@ -1,0 +1,12 @@
+name = "guanxilicai"
+main = "src/worker.js"
+compatibility_date = "2026-06-25"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "guanxilicai-db"
+database_id = "ac17a7f9-a20f-4ad6-81f1-b5f321f423c4"

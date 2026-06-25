@@ -1,0 +1,20 @@
+{
+  "name": "guanxi-finance-web",
+  "version": "1.0.0",
+  "description": "冠希理财网站与轻量 Node.js 后端",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "cf:dev": "wrangler dev",
+    "cf:deploy": "wrangler deploy"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "finance",
+    "bookkeeping",
+    "node"
+  ],
+  "license": "UNLICENSED"
+}
